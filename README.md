@@ -4,9 +4,7 @@
 
 شمارنده‌ی امتیاز بازی شلم برای دو تیم. یک فایل HTML است که روی گوشی و کامپیوتر در مرورگر کار می‌کند و می‌تواند داخل تلگرام هم به‌صورت Mini App باز شود. نصب و ساخت (build) ندارد.
 
-**آزمایش آنلاین:** [`https://USERNAME.github.io/REPO/shelem.html`](https://USERNAME.github.io/REPO/shelem.html)
-
-> `USERNAME` و `REPO` را با نام کاربری و نام ریپوی خودت عوض کن.
+**آزمایش آنلاین:** [`https://mahan421-h.github.io/shelem/shelem.html`](https://mahan421-h.github.io/shelem/shelem.html)
 
 ## قابلیت‌ها
 
